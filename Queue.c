@@ -1,1 +1,12 @@
-int main
+enqueue()
+{
+}
+dequeue()
+{
+}
+display()
+{
+}
+int main()
+{
+}
